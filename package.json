@@ -1,0 +1,13 @@
+{
+  "name": "devops-stage-1-api",
+  "version": "1.0.0",
+  "description": "HNG Internship DevOps Stage 1 personal API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0"
+  }
+}
