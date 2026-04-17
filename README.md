@@ -1,4 +1,4 @@
-# HNG DevOps Stage 1 - Personal API
+# Personal API
 
 A minimal REST API built with Node.js and Express.
 
